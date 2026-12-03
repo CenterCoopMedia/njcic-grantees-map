@@ -25,5 +25,10 @@
     "host": "Nestify",
     "path": "/public_html/map/",
     "cicd": "github-actions"
+  },
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
   }
 }
